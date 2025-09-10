@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Prof. Dr. Fernando Beconi
+N:Beconi ;Prof. Dr. Fernando ;;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:info@estudiobeconi.com
+TEL;TYPE=CELL:+595 981 413058
+item1.TEL:+59521492836
+item1.X-ABLabel:Oficina
+ORG:Estudio Beconi
+TITLE:Director General
+item2.URL:https\://estudiobeconi.com/
+item2.X-ABLabel:_$!<HomePage>!$_
+item3.URL:https\://sites.google.com/view/fernandobeconi/inicio
+item3.X-ABLabel:Tarjeta digital
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzG1X5WqdMZUwEMWEKd2_C
+ iLAzOoc4jLaOJtU2pTfipmE7Ds0Nl-
+CATEGORIES:myContacts
+END:VCARD
